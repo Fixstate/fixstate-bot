@@ -13,7 +13,7 @@ dependencies = [
 [[package]]
 name = "fixstate-infer"
 version = "0.1.0"
-source = "git+https://github.com/Fixstate/fixstate-infer?rev=0d6f89a1242bc19b6ddd428f779c8afbf0b20b34#0d6f89a1242bc19b6ddd428f779c8afbf0b20b34"
+source = "git+https://github.com/Fixstate/fixstate-infer?rev=af6fb91e6142ec764563746451d8c1ca0b009296#af6fb91e6142ec764563746451d8c1ca0b009296"
 dependencies = [
  "serde",
  "serde_json",

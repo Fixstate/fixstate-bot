@@ -16,7 +16,7 @@ path = "src/main.rs"
 serde_json = "1"
 # Sibling standalone inference crate (CPU-only .hlgbin loading).
 # Inference engine (public sibling repo, pinned rev).
-fixstate-infer = { git = "https://github.com/Fixstate/fixstate-infer", rev = "0d6f89a1242bc19b6ddd428f779c8afbf0b20b34" }
+fixstate-infer = { git = "https://github.com/Fixstate/fixstate-infer", rev = "af6fb91e6142ec764563746451d8c1ca0b009296" }
 
 [profile.release]
 opt-level = 3
