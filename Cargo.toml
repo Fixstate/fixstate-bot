@@ -15,9 +15,8 @@ path = "src/main.rs"
 [dependencies]
 serde_json = "1"
 # Sibling standalone inference crate (CPU-only .hlgbin loading).
-# TODO(publish): switch to a git dependency on github.com/Fixstate/fixstate-infer
-# once both repos are pushed, per PLAN.md's dependency strategy.
-fixstate-infer = { path = "../fixstate-infer" }
+# Inference engine (public sibling repo, pinned rev).
+fixstate-infer = { git = "https://github.com/Fixstate/fixstate-infer", rev = "0d6f89a1242bc19b6ddd428f779c8afbf0b20b34" }
 
 [profile.release]
 opt-level = 3

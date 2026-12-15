@@ -36,11 +36,9 @@ a labelled stand-in for tests/fallbacks and returns a clear
 "not wired" error; tool-only prompts such as `!calc 12*3` still work
 without a model generation step.
 
-**TODO(publish):** switch the path dependency in `Cargo.toml` to a git
-dependency on `github.com/Fixstate/fixstate-infer` once both repos are
-pushed (per `PLAN.md`'s dependency strategy). Building locally
-therefore expects `fixstate-infer` checked out next to this repo
-(`../fixstate-infer`).
+Inference comes from the `fixstate-infer` crate, depended on via a
+pinned git revision of github.com/Fixstate/fixstate-infer (see
+`Cargo.toml`); no sibling checkout needed.
 
 ## Build & run
 

@@ -18,10 +18,8 @@
 //! clearly-labelled stand-in for tests/fallbacks: every forward through
 //! it fails with [`NOT_WIRED_MESSAGE`] instead of panicking.
 //!
-//! TODO(publish): `Cargo.toml` depends on `fixstate-infer` by path
-//! (`../fixstate-infer`) for local development; switch it to a git
-//! dependency on github.com/Fixstate/fixstate-infer once both repos are
-//! pushed (see `PLAN.md`).
+//! `Cargo.toml` depends on `fixstate-infer` via a pinned git revision
+//! of github.com/Fixstate/fixstate-infer.
 
 use std::path::{Path, PathBuf};
 
