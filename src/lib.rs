@@ -9,8 +9,8 @@
 //! Model inference is *not* vendored here: [`agent_runtime`] talks to the
 //! [`infer::InferEngine`] trait only, backed in production by
 //! [`infer::FixstateInferEngine`] over the sibling `fixstate-infer` crate
-//! (path dependency, CPU-only `.hlgbin` loading; switch to a git
-//! dependency once both repos are pushed — see `src/infer.rs`).
+//! (pinned git-revision dependency, CPU-only `.hlgbin` loading —
+//! see `src/infer.rs` and `Cargo.toml`).
 //! [`infer::StubInferEngine`] remains as a labelled stand-in for
 //! tests/fallbacks. Everything is CPU-only; no GPU backend is required
 //! or used.
