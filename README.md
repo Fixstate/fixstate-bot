@@ -22,8 +22,9 @@ a FixState model. Adapted from the `hlg-core-rs` sources
 ## Inference dependency
 
 Model inference comes from the sibling **`fixstate-infer`** crate (lib
-`fixstate_infer`, CPU-only `.hlgbin` loading), depended on by path
-(`path = "../fixstate-infer"`). The runtime talks to a local
+`fixstate_infer`, CPU-only `.hlgbin` loading), depended on via a pinned
+git revision of `github.com/Fixstate/fixstate-infer` (see `Cargo.toml`);
+no sibling checkout needed. The runtime talks to a local
 [`InferEngine`](src/infer.rs) trait capturing exactly the calls the
 original code made on `HLGLM` (`vocab`/`d_model` + an incremental
 `forward` returning last-position logits and carried state);
@@ -35,10 +36,6 @@ returns that adapter. The BPE tokenizer likewise comes from
 a labelled stand-in for tests/fallbacks and returns a clear
 "not wired" error; tool-only prompts such as `!calc 12*3` still work
 without a model generation step.
-
-Inference comes from the `fixstate-infer` crate, depended on via a
-pinned git revision of github.com/Fixstate/fixstate-infer (see
-`Cargo.toml`); no sibling checkout needed.
 
 ## Build & run
 
@@ -58,7 +55,5 @@ defaults can be overridden with `FIXSTATE_CKPT_DIR` /
 
 ## Deferred
 
-- Switch the `fixstate-infer` path dependency to a git dependency once
-  both repos are pushed (see above).
 - GPUI desktop UI from the original `bin/agent.rs` (intentionally
   dropped; headless CLI only).
