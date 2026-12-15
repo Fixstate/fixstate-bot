@@ -1,0 +1,23 @@
+[package]
+name = "fixstate-bot"
+version = "0.1.0"
+edition = "2021"
+description = "FixState agent/bot runtime: tool calling and session logic on top of a FixState inference engine (CPU only)"
+
+[lib]
+name = "fixstate_bot"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fixstate-bot"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = "1"
+# Sibling standalone inference crate (CPU-only .hlgbin loading).
+# TODO(publish): switch to a git dependency on github.com/Fixstate/fixstate-infer
+# once both repos are pushed, per PLAN.md's dependency strategy.
+fixstate-infer = { path = "../fixstate-infer" }
+
+[profile.release]
+opt-level = 3
